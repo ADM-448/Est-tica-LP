@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estética Avançada</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-top">
+            <div class="logo">ESTÉTICA</div>
+            <div class="contact-header">(11) 3584-8080 <a href="#contato" class="btn-top">Entre em contato</a></div>
+        </div>
+        <div class="nav-links-bg">
+            <ul class="container">
+                <li><a href="#inicio">INÍCIO</a></li>
+                <li><a href="#sobre">QUEM SOMOS</a></li>
+                <li><a href="#procedimentos">PROCEDIMENTOS</a></li>
+                <li><a href="#depoimentos">DEPOIMENTOS</a></li>
+                <li><a href="#contato">CONTATO</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero container">
+        <div class="hero-text">
+            <span class="subtitle">ESTÉTICA AVANÇADA & BEM-ESTAR</span>
+            <h1>Realce sua beleza natural com tratamentos exclusivos.</h1>
+            <p>Sou Eleonor Jasmim, especialista em harmonização facial e cuidados que devolvem a sua autoestima e
+                confiança.</p>
+            <a href="#contato" class="btn-main">Agendar minha avaliação</a>
+        </div>
+        <div class="hero-img-wrapper">
+            <img src="img/topo.jpg" alt="Eleonor Jasmim Esteticista">
+        </div>
+    </header>
+
+    <section id="procedimentos" class="gallery-section container">
+        <div class="section-title">
+            <h2>Galeria de Resultados</h2>
+            <p>Veja a transformação real das nossas clientes.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="img/resultado.jpeg" alt="Antes e Depois">
+            </div>
+            <div class="gallery-item">
+                <img src="img/resultado2.jpeg" alt="Antes e Depois">
+            </div>
+            <div class="gallery-item">
+                <img src="img/resultado3.jpeg" alt="Antes e Depois">
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact-footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>Localização</h3>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197503123456!2d-46.65239!3d-23.56467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMzJzUyLjgiUyA0NsKwMzknMDguNiJX!5e0!3m2!1spt-BR!2sbr!4v1600000000000"
+                        width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="address-details">
+                    <p>📍 Av. São Sebastião, 2335 - Centro</p>
+                    <p>📞 (11) 3584-8080</p>
+                </div>
+            </div>
+
+            <div class="footer-form">
+                <h3>Fale Conosco:</h3>
+                <form id="form-contato">
+                    <input type="text" id="nome" placeholder="Nome completo" required>
+                    <input type="email" id="email" placeholder="E-mail" required>
+                    <input type="tel" id="whatsapp" placeholder="WhatsApp">
+                    <textarea id="mensagem" placeholder="Deixe aqui o motivo do seu contato"></textarea>
+                    <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                </form>
+                <div id="status-envio" style="margin-top: 15px; font-weight: bold;"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
